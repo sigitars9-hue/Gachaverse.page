@@ -1,5 +1,6 @@
 // app/peraturan/page.jsx
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
 import {
   BookOpenCheck,
   ShieldAlert,
@@ -15,10 +16,12 @@ import {
   Info,
 } from "lucide-react";
 
-export const metadata = {
-  title: "Peraturan Umum Komunitas — Gachaverse.id",
-  description: "Aturan umum yang berlaku di seluruh grup Gachaverse.id.",
-};
+export const metadata = buildMetadata({
+  title: "Peraturan Umum Komunitas",
+  description:
+    "Aturan umum yang berlaku di seluruh grup Gachaverse.id, komunitas game gacha Indonesia. Baca sebelum bergabung.",
+  path: "/peraturan",
+});
 
 function SectionTitle({ id, icon: Icon, children, subtitle }) {
   return (
